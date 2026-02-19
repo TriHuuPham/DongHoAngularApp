@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{54A90642-561A-4BB1-A94E-469ADEE60C69}") = "donghoangularapp.client", "donghoangularapp.client\donghoangularapp.client.esproj", "{4D8312C6-6875-F1F3-634F-901FB026E9F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DongHoAngularApp.Server", "DongHoAngularApp.Server\DongHoAngularApp.Server.csproj", "{D2FA1F9F-1068-47E5-B47C-E5B01E8E5B93}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D8312C6-6875-F1F3-634F-901FB026E9F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D8312C6-6875-F1F3-634F-901FB026E9F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D8312C6-6875-F1F3-634F-901FB026E9F6}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{4D8312C6-6875-F1F3-634F-901FB026E9F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D8312C6-6875-F1F3-634F-901FB026E9F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4D8312C6-6875-F1F3-634F-901FB026E9F6}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{D2FA1F9F-1068-47E5-B47C-E5B01E8E5B93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D2FA1F9F-1068-47E5-B47C-E5B01E8E5B93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D2FA1F9F-1068-47E5-B47C-E5B01E8E5B93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D2FA1F9F-1068-47E5-B47C-E5B01E8E5B93}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1D182BE0-C1CC-4D2A-A5A3-14DCC357DE98}
+	EndGlobalSection
+EndGlobal
